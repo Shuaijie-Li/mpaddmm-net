@@ -1,0 +1,14 @@
+# Core dependencies of the MPADMM-Net pipeline.
+# Versions used for the paper: torch 2.x (CUDA 12.6 build), numpy 2.x, scipy 1.x,
+# pandas 2.x/3.x, matplotlib 3.x, nibabel 5.x.  Lower bounds below are the ones
+# the code was written against; anything newer generally works.
+torch>=2.0
+numpy>=1.24
+scipy>=1.10
+pandas>=1.5
+matplotlib>=3.6
+nibabel>=4.0
+
+# A CUDA build of torch is strongly recommended: the reported timings (13.1 ms
+# per slice for U-Net, 112 ms for MPADMM-Net) were measured on one NVIDIA
+# TITAN X.  With a CPU-only build the same code runs, roughly 30x slower.

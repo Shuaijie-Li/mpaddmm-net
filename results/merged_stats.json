@@ -1,0 +1,408 @@
+{
+ "order": [
+  "ADMM-K2",
+  "ADMM-K4",
+  "ADMM-K8",
+  "MPADMM-Net",
+  "U-Net",
+  "PottsMGNet",
+  "MPADMM-Scalar"
+ ],
+ "subjects": [
+  "IBSR_01",
+  "IBSR_02",
+  "IBSR_03",
+  "IBSR_04",
+  "IBSR_05",
+  "IBSR_06",
+  "IBSR_07",
+  "IBSR_08",
+  "IBSR_09",
+  "IBSR_10",
+  "IBSR_11",
+  "IBSR_12",
+  "IBSR_13",
+  "IBSR_14",
+  "IBSR_15",
+  "IBSR_16",
+  "IBSR_17",
+  "IBSR_18"
+ ],
+ "table1": [
+  [
+   "ADMM-K2",
+   "0.045\u00b10.020",
+   "0.753\u00b10.081",
+   "0.821\u00b10.070",
+   "0.540"
+  ],
+  [
+   "ADMM-K4",
+   "0.052\u00b10.023",
+   "0.820\u00b10.057",
+   "0.846\u00b10.053",
+   "0.573"
+  ],
+  [
+   "ADMM-K8",
+   "0.059\u00b10.027",
+   "0.852\u00b10.043",
+   "0.866\u00b10.033",
+   "0.593"
+  ],
+  [
+   "MPADMM-Net",
+   "0.821\u00b10.077",
+   "0.949\u00b10.011",
+   "0.905\u00b10.019",
+   "0.892"
+  ],
+  [
+   "U-Net",
+   "0.895\u00b10.038",
+   "0.970\u00b10.012",
+   "0.938\u00b10.016",
+   "0.934"
+  ],
+  [
+   "PottsMGNet",
+   "0.851\u00b10.056",
+   "0.966\u00b10.014",
+   "0.932\u00b10.020",
+   "0.916"
+  ],
+  [
+   "MPADMM-Scalar",
+   "0.603\u00b10.108",
+   "0.934\u00b10.015",
+   "0.874\u00b10.034",
+   "0.803"
+  ]
+ ],
+ "pairs": [
+  {
+   "ref": "MPADMM-Net",
+   "other": "ADMM-K2",
+   "family": "dice",
+   "delta": 0.3522,
+   "p_ttest": 1.56e-14,
+   "p_wilcoxon": 7.63e-06,
+   "p_bh": 1.02e-05
+  },
+  {
+   "ref": "MPADMM-Net",
+   "other": "ADMM-K4",
+   "family": "dice",
+   "delta": 0.3193,
+   "p_ttest": 1.68e-15,
+   "p_wilcoxon": 7.63e-06,
+   "p_bh": 1.02e-05
+  },
+  {
+   "ref": "MPADMM-Net",
+   "other": "ADMM-K8",
+   "family": "dice",
+   "delta": 0.2993,
+   "p_ttest": 1.17e-16,
+   "p_wilcoxon": 7.63e-06,
+   "p_bh": 1.02e-05
+  },
+  {
+   "ref": "MPADMM-Net",
+   "other": "U-Net",
+   "family": "dice",
+   "delta": -0.0421,
+   "p_ttest": 2.31e-08,
+   "p_wilcoxon": 7.63e-06,
+   "p_bh": 1.02e-05
+  },
+  {
+   "ref": "MPADMM-Net",
+   "other": "PottsMGNet",
+   "family": "dice",
+   "delta": -0.0243,
+   "p_ttest": 0.000176,
+   "p_wilcoxon": 0.000328,
+   "p_bh": 0.000358
+  },
+  {
+   "ref": "MPADMM-Net",
+   "other": "MPADMM-Scalar",
+   "family": "dice",
+   "delta": 0.0885,
+   "p_ttest": 6.62e-09,
+   "p_wilcoxon": 7.63e-06,
+   "p_bh": 1.02e-05
+  },
+  {
+   "ref": "MPADMM-Net",
+   "other": "ADMM-K2",
+   "family": "iou",
+   "delta": 0.3823,
+   "p_ttest": 6.87e-14,
+   "p_wilcoxon": 7.63e-06,
+   "p_bh": 1.02e-05
+  },
+  {
+   "ref": "MPADMM-Net",
+   "other": "ADMM-K4",
+   "family": "iou",
+   "delta": 0.3414,
+   "p_ttest": 1.76e-14,
+   "p_wilcoxon": 7.63e-06,
+   "p_bh": 1.02e-05
+  },
+  {
+   "ref": "MPADMM-Net",
+   "other": "ADMM-K8",
+   "family": "iou",
+   "delta": 0.3157,
+   "p_ttest": 9.13e-16,
+   "p_wilcoxon": 7.63e-06,
+   "p_bh": 1.02e-05
+  },
+  {
+   "ref": "MPADMM-Net",
+   "other": "U-Net",
+   "family": "iou",
+   "delta": -0.0589,
+   "p_ttest": 1.56e-10,
+   "p_wilcoxon": 7.63e-06,
+   "p_bh": 1.02e-05
+  },
+  {
+   "ref": "MPADMM-Net",
+   "other": "PottsMGNet",
+   "family": "iou",
+   "delta": -0.0354,
+   "p_ttest": 4.26e-06,
+   "p_wilcoxon": 1.53e-05,
+   "p_bh": 1.96e-05
+  },
+  {
+   "ref": "MPADMM-Net",
+   "other": "MPADMM-Scalar",
+   "family": "iou",
+   "delta": 0.1057,
+   "p_ttest": 4.97e-10,
+   "p_wilcoxon": 7.63e-06,
+   "p_bh": 1.02e-05
+  },
+  {
+   "ref": "MPADMM-Net",
+   "other": "ADMM-K2",
+   "family": "sen",
+   "delta": 0.2336,
+   "p_ttest": 2.1e-09,
+   "p_wilcoxon": 7.63e-06,
+   "p_bh": 1.02e-05
+  },
+  {
+   "ref": "MPADMM-Net",
+   "other": "ADMM-K4",
+   "family": "sen",
+   "delta": 0.2038,
+   "p_ttest": 1.93e-09,
+   "p_wilcoxon": 7.63e-06,
+   "p_bh": 1.02e-05
+  },
+  {
+   "ref": "MPADMM-Net",
+   "other": "ADMM-K8",
+   "family": "sen",
+   "delta": 0.1809,
+   "p_ttest": 1.65e-09,
+   "p_wilcoxon": 7.63e-06,
+   "p_bh": 1.02e-05
+  },
+  {
+   "ref": "MPADMM-Net",
+   "other": "U-Net",
+   "family": "sen",
+   "delta": -0.0366,
+   "p_ttest": 1.08e-07,
+   "p_wilcoxon": 7.63e-06,
+   "p_bh": 1.02e-05
+  },
+  {
+   "ref": "MPADMM-Net",
+   "other": "PottsMGNet",
+   "family": "sen",
+   "delta": -0.0234,
+   "p_ttest": 6.01e-06,
+   "p_wilcoxon": 7.63e-06,
+   "p_bh": 1.02e-05
+  },
+  {
+   "ref": "MPADMM-Net",
+   "other": "MPADMM-Scalar",
+   "family": "sen",
+   "delta": 0.0546,
+   "p_ttest": 4.74e-08,
+   "p_wilcoxon": 7.63e-06,
+   "p_bh": 1.02e-05
+  },
+  {
+   "ref": "MPADMM-Net",
+   "other": "ADMM-K2",
+   "family": "spe",
+   "delta": 0.0095,
+   "p_ttest": 9.03e-07,
+   "p_wilcoxon": 7.63e-06,
+   "p_bh": 1.02e-05
+  },
+  {
+   "ref": "MPADMM-Net",
+   "other": "ADMM-K4",
+   "family": "spe",
+   "delta": 0.0061,
+   "p_ttest": 5.22e-07,
+   "p_wilcoxon": 7.63e-06,
+   "p_bh": 1.02e-05
+  },
+  {
+   "ref": "MPADMM-Net",
+   "other": "ADMM-K8",
+   "family": "spe",
+   "delta": 0.0042,
+   "p_ttest": 3.4e-08,
+   "p_wilcoxon": 7.63e-06,
+   "p_bh": 1.02e-05
+  },
+  {
+   "ref": "MPADMM-Net",
+   "other": "U-Net",
+   "family": "spe",
+   "delta": -0.0017,
+   "p_ttest": 4.39e-09,
+   "p_wilcoxon": 7.63e-06,
+   "p_bh": 1.02e-05
+  },
+  {
+   "ref": "MPADMM-Net",
+   "other": "PottsMGNet",
+   "family": "spe",
+   "delta": -0.0014,
+   "p_ttest": 2.7e-08,
+   "p_wilcoxon": 7.63e-06,
+   "p_bh": 1.02e-05
+  },
+  {
+   "ref": "MPADMM-Net",
+   "other": "MPADMM-Scalar",
+   "family": "spe",
+   "delta": 0.0011,
+   "p_ttest": 2.84e-06,
+   "p_wilcoxon": 0.000232,
+   "p_bh": 0.000261
+  },
+  {
+   "ref": "MPADMM-Net",
+   "other": "ADMM-K2",
+   "family": "hd95",
+   "delta": -44.3411,
+   "p_ttest": 8.36e-12,
+   "p_wilcoxon": 7.63e-06,
+   "p_bh": 1.02e-05
+  },
+  {
+   "ref": "MPADMM-Net",
+   "other": "ADMM-K4",
+   "family": "hd95",
+   "delta": -43.7164,
+   "p_ttest": 9.8e-12,
+   "p_wilcoxon": 7.63e-06,
+   "p_bh": 1.02e-05
+  },
+  {
+   "ref": "MPADMM-Net",
+   "other": "ADMM-K8",
+   "family": "hd95",
+   "delta": -43.2903,
+   "p_ttest": 1.03e-11,
+   "p_wilcoxon": 7.63e-06,
+   "p_bh": 1.02e-05
+  },
+  {
+   "ref": "MPADMM-Net",
+   "other": "U-Net",
+   "family": "hd95",
+   "delta": 6.3765,
+   "p_ttest": 0.000198,
+   "p_wilcoxon": 0.000107,
+   "p_bh": 0.000124
+  },
+  {
+   "ref": "MPADMM-Net",
+   "other": "PottsMGNet",
+   "family": "hd95",
+   "delta": 2.9282,
+   "p_ttest": 0.0882,
+   "p_wilcoxon": 0.119,
+   "p_bh": 0.122
+  },
+  {
+   "ref": "MPADMM-Net",
+   "other": "MPADMM-Scalar",
+   "family": "hd95",
+   "delta": -17.3605,
+   "p_ttest": 3.56e-05,
+   "p_wilcoxon": 5.34e-05,
+   "p_bh": 6.63e-05
+  },
+  {
+   "ref": "MPADMM-Net",
+   "other": "ADMM-K2",
+   "family": "assd",
+   "delta": -38.1287,
+   "p_ttest": 8.12e-11,
+   "p_wilcoxon": 7.63e-06,
+   "p_bh": 1.02e-05
+  },
+  {
+   "ref": "MPADMM-Net",
+   "other": "ADMM-K4",
+   "family": "assd",
+   "delta": -37.859,
+   "p_ttest": 1.04e-10,
+   "p_wilcoxon": 7.63e-06,
+   "p_bh": 1.02e-05
+  },
+  {
+   "ref": "MPADMM-Net",
+   "other": "ADMM-K8",
+   "family": "assd",
+   "delta": -37.6422,
+   "p_ttest": 1.2e-10,
+   "p_wilcoxon": 7.63e-06,
+   "p_bh": 1.02e-05
+  },
+  {
+   "ref": "MPADMM-Net",
+   "other": "U-Net",
+   "family": "assd",
+   "delta": 4.2768,
+   "p_ttest": 0.00527,
+   "p_wilcoxon": 0.00769,
+   "p_bh": 0.00814
+  },
+  {
+   "ref": "MPADMM-Net",
+   "other": "PottsMGNet",
+   "family": "assd",
+   "delta": 1.5523,
+   "p_ttest": 0.345,
+   "p_wilcoxon": 0.369,
+   "p_bh": 0.369
+  },
+  {
+   "ref": "MPADMM-Net",
+   "other": "MPADMM-Scalar",
+   "family": "assd",
+   "delta": -15.4558,
+   "p_ttest": 8.06e-05,
+   "p_wilcoxon": 7.63e-05,
+   "p_bh": 9.16e-05
+  }
+ ]
+}

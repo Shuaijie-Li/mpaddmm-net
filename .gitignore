@@ -1,0 +1,21 @@
+# generated / local artefacts, never committed
+__pycache__/
+*.py[cod]
+*.bak
+*.docx
+
+# experiment output: regenerate with run_ibsr_experiments.py
+outputs/
+paper_figs/
+fake_ibsr/
+data/IBSR_nifti_stripped/
+
+# large demo images kept out of the repository
+admm_baseline.png
+clean_baseline.png
+diagnose_ibsr.png
+
+# environments
+.venv/
+venv/
+.ipynb_checkpoints/
