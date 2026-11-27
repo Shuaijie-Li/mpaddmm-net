@@ -99,6 +99,19 @@ The qualitative panels (Figures 2, 3 and 8) are assembled from the per-slice
 predictions written by `--dump-preds`; no retraining is needed to change slices,
 columns or colours.
 
+### 6. Audit the statistics without retraining
+
+```bash
+python _dev/verify_stats.py      # recompute Table 3, the Wilcoxon check and BH
+python _dev/verify_stats.py --out results/paired_tests_recomputed.md
+```
+
+This reads `results/merged_results_per_case.csv`, recomputes the 27 paired
+t-tests, the Wilcoxon signed-rank check and the Benjamini-Hochberg q-values,
+prints them next to the values quoted in the paper, and exits with a non-zero
+status if any cell disagrees. It needs no GPU and runs in about a second, so it
+doubles as a regression test after any re-run.
+
 ## What is in `results/`
 
 | File | Contents |
@@ -140,6 +153,7 @@ MPADMM-Net/
 ├── requirements.txt, LICENSE, .gitignore
 ├── _dev/
 │   ├── merge_revision.py   # per-case CSVs -> merged tables + paired tests + BH
+│   ├── verify_stats.py     # released CSV -> Table 3 + BH check (no GPU)
 │   ├── make_bars.py        # per-case CSVs -> the grouped-bar figures
 │   ├── collect_results.py  # experiment outputs -> paper_data.json (legacy Word build)
 │   ├── build_paper.js      # paper_data.json -> docx (legacy, not used for the LaTeX paper)
